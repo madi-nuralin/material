@@ -196,7 +196,7 @@
 							</dt>
 							<dd class="mt-1 _text-sm/6 text-slate-400 sm:col-span-2 sm:mt-0">
 								{foreach name="keywords" from=$publication->getLocalizedData('keywords') item="keyword"}
-									{$keyword|escape}{if !$smarty.foreach.keywords.last}{translate key="common.commaListSeparator"}{/if}
+									{$keyword.name|escape}{if !$smarty.foreach.keywords.last}{translate key="common.commaListSeparator"}{/if}
 								{/foreach}
 							</dd>
 						</div>
